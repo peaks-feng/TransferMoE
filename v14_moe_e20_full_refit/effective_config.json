@@ -1,0 +1,13 @@
+{
+  "stat": {},
+  "cross": {
+    "graph": "none",
+    "se": false,
+    "lhuc": false,
+    "ppnet": false,
+    "stat_input": 1,
+    "prior_strength": 1.0,
+    "fibi": false,
+    "dcn_layers": 0
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "checkpoint_sha256": "1c109ee7d7001034a481476223d96596d9ff2bf22db14896ef89f658bac29ad6",
+  "source_scope": "PTM official train; fraction=1.0; validation=True; target symptom exclusion=False; authorization user attested=False",
+  "source_records": 25871,
+  "source_herbs": 811,
+  "source_symptoms": 390,
+  "target_herbs": 805,
+  "target_symptoms": 390,
+  "herb_matches": 805,
+  "symptom_matches": 390,
+  "herb_id_changed": 804,
+  "symptom_id_changed": 390,
+  "mode": "full",
+  "source_authorization": "user attested; not independently verified",
+  "target_vocab_sha256": "0143126f6d1d8ada208eb59e47f7dc498580ee36c782766c508b6ea25a97744f",
+  "herb_bge_cosine": {
+    "mean": 1.0,
+    "min": 0.9999998211860657
+  },
+  "symptom_bge_cosine": {
+    "mean": 1.0,
+    "min": 0.9999998211860657
+  }
+}

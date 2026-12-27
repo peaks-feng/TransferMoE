@@ -1,0 +1,49 @@
+{
+  "cross": [
+    {
+      "epoch": 1,
+      "loss": 0.06046868396894536,
+      "ranking": "soft",
+      "tau": 1.0,
+      "seconds": 70.92279299999973,
+      "parameters": 120518,
+      "peak_cuda_mb": 437.42431640625
+    },
+    {
+      "epoch": 2,
+      "loss": 0.06043078648978722,
+      "ranking": "soft",
+      "tau": 1.0,
+      "seconds": 67.49193160000141,
+      "parameters": 120518,
+      "peak_cuda_mb": 437.89794921875
+    },
+    {
+      "epoch": 3,
+      "loss": 0.06040879630471413,
+      "ranking": "soft",
+      "tau": 1.0,
+      "seconds": 71.42319909999969,
+      "parameters": 120518,
+      "peak_cuda_mb": 437.89794921875
+    },
+    {
+      "epoch": 4,
+      "loss": 0.06038265221188303,
+      "ranking": "soft",
+      "tau": 1.0,
+      "seconds": 69.86303749999934,
+      "parameters": 120518,
+      "peak_cuda_mb": 437.89794921875
+    },
+    {
+      "epoch": 5,
+      "loss": 0.0603670281292279,
+      "ranking": "soft",
+      "tau": 1.0,
+      "seconds": 73.13045360000069,
+      "parameters": 120518,
+      "peak_cuda_mb": 437.89794921875
+    }
+  ]
+}
