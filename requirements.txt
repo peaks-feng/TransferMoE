@@ -1,0 +1,5 @@
+numpy>=1.24
+torch>=2.0
+# Optional for tree ranking: lightgbm==4.6.0 (install separately, see README)
+
+matplotlib>=3.7
